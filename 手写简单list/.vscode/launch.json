@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/xiaojin/myCode/C++study/C++git/手写简单list",
+      "program": "/Users/xiaojin/myCode/C++study/C++git/手写简单list/build/Debug/outDebug"
+    }
+  ]
+}
